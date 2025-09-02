@@ -1,0 +1,12 @@
+[virtualenvs]
+create = false
+in-project = false
+
+[experimental]
+# Use system git client for better performance with private repositories
+system-git-client = true
+
+[installer]
+# Use parallel installation for faster dependency resolution
+parallel = true
+max-workers = 10

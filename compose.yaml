@@ -1,0 +1,17 @@
+x-base-config: &base-config
+  tty: true
+  build:
+    context: .
+    args:
+      - APP_DIR=${APP_DIR}
+  env_file:
+    - path: .env
+      required: false
+  volumes:
+    - ".:${APP_DIR}"
+    - "./data:/data"
+
+services:
+  script:
+    <<: *base-config
+    container_name: python-script
